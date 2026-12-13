@@ -1,0 +1,9 @@
+{
+  "name": "paint-your-nikon-f3",
+  "private": true,
+  "scripts": {
+    "build": "python build.py",
+    "start": "python build.py && node server.js",
+    "serve": "node server.js"
+  }
+}
