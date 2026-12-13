@@ -2,6 +2,8 @@
 
 A 3D color configurator for the Nikon F3. Spin the camera, paint every part, try ready-made editions, pull a palette from a photo, and export a reference sheet with every angle for whoever is going to paint the real camera.
 
+**Live site:** https://httpred0.github.io/paint-your-nikon-f3/
+
 Everything runs in the browser. There is no backend, and photos you load never leave your device.
 
 ## Features
@@ -53,6 +55,10 @@ build.py        builds web/index.html
 server.js       local server
 isl.mjs         helper to inspect mesh islands in a GLB
 ```
+
+## Deploy
+
+Every push to `main` builds the page and publishes it to GitHub Pages through `.github/workflows/pages.yml`.
 
 ## 3D model
 
